@@ -4,11 +4,11 @@
 On July 7, 2020 I tried to connect the comma panda to my 2003 Ford F150 to view CAN channels. 
 Unfortunately, the comma panda was not able to see any channels. 
 
-Still as an exercise, I wanted to outline what I did and capture it in github wiki format. 
+Still as an exercise, I wanted to outline what I did and capture it in GitHub wiki format. 
 
 
 ### Steps 1: Plug panda in to laptop over USB to check it connects to computer. 
 
 To do this I used a [Male-Male USB cable](https://www.amazon.com/gp/product/B01KRO8D20/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) with a [USB A to USB C dongle](https://www.amazon.com/gp/product/B01GGKYXVE/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) adapter to plug into my 2019 Macbook Air
-<img src="images/Panda_Test_F150/connecting_panda_red_light.png" width="400">
+<img src="images/Panda_Test_F150/connecting_panda_red_light.png" width="600">
 
