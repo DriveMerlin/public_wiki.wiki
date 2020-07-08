@@ -35,7 +35,7 @@ On the F150 the OBD_II port is located in the Driver's side footwell by one's ri
 <img src="images/Panda_Test_F150/OBD_II_panda_wide.png" width="600"><br />
 <br />
 Here is a side by side comparison of what the port looks like without the panda connected. And using the pinout diagram below you can see which communication protocols are present on the 2003 Ford F150. You can see very plainly that the 2003 F150 is missing the CAN Bus High and CAN Bus Low pins. This is common for vehicles made pre-2008. The comma panda does not support J1850.<br />
-<img src="images/Panda_Test_F150/OBD_II_port.png" width="600">
+<img src="images/Panda_Test_F150/OBD_II_port.png" width="800">
 <img src="images/Panda_Test_F150/OBD2-Connector-Pinout.png" width="600">
 
 **Step 2:** <br />
