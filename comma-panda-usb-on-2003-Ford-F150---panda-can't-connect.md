@@ -36,7 +36,7 @@ On the F150 the OBD_II port is located in the Driver's side footwell by one's ri
 <br />
 Here is a side by side comparison of what the port looks like without the panda connected. And using the pinout diagram below you can see which communication protocols are present on the 2003 Ford F150. <br />
 <img src="images/Panda_Test_F150/OBD_II_port.png" width="600">
-
+<img src="images/Panda_Test_F150/OBD2-Connector-Pinout.png" width="600">
 
 
 
