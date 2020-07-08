@@ -13,5 +13,9 @@ I used a [Male-Male USB cable](https://www.amazon.com/gp/product/B01KRO8D20/ref=
 <img src="images/Panda_Test_F150/connecting_panda_red_light.png" width="600">
 
 **Step 2:** <br />
-With chrome browser on the page `https://my.comma.ai/cabana/`when I connected the panda I get a display saying that chrome recognizes the panda and wants to load [cabana](https://community.comma.ai/wiki/index.php/Cabana)
+With the chrome browser open to the page `https://my.comma.ai/cabana/` as I am connecting the panda, I get a display saying that chrome recognizes the panda and wants to load [cabana](https://community.comma.ai/wiki/index.php/Cabana). I clicked this pop up box to begin the cabana web program.
 <img src="images/Panda_Test_F150/chrome_recognize_panda.png" width="600">
+
+**Step 3:** <br />
+Next I want to select Live Data. In this example I am trying to see data streaming on the OBD_II port on my 2003 Ford F105
+<img src="images/Panda_Test_F150/cabana_options.png" width="600">
