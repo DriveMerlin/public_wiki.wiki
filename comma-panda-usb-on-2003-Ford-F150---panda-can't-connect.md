@@ -24,6 +24,9 @@ Next I want to select **_Launch Realtime Streaming_**. In this example I am tryi
 Next I need to select a .dbc file, which is like a decoder ring for labeling CAN parameters so they can be human readable.  Unfortunately, I don't know if there even is a .dbc file for the 2003 Ford F150 in Open_DBC.  The closest thing I can find is a /...bodycan_2011.dbc file, which is probably not going to be right, but it won't stop data, so it's ok if this is wrong. <br />
 <img src="images/Panda_Test_F150/cabana_dbc_select.png" width="600">
 
+**Step 5:** <br />
+I now am seeing the cabana connected to the panda, however, because there is no vehicle present, we don't see any data, (however it doesn't work later on the vehicle either, but this is just a demonstration so fyi, this is where data will load) Here is an example of what cabana in action is supposed to look like, [demo](https://my.comma.ai/cabana/?demo=1)
+
 
 
 
