@@ -26,6 +26,7 @@ Next I need to select a .dbc file, which is like a decoder ring for labeling CAN
 
 **Step 5:** <br />
 I now am seeing the cabana connected to the panda, however, because there is no vehicle present, we don't see any data, (however it doesn't work later on the vehicle either, but this is just a demonstration so fyi, this is where data will load) Here is an example of what cabana in action is supposed to look like, [demo](https://my.comma.ai/cabana/?demo=1)
+<img src="images/Panda_Test_F150/blank_cabana_screen.png" width="600">
 
 
 
