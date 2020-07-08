@@ -11,3 +11,5 @@ Still as an exercise, I wanted to outline what I did and capture it in GitHub wi
 **Step 1:** I used a [Male-Male USB cable](https://www.amazon.com/gp/product/B01KRO8D20/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) with a [USB A to USB C dongle](https://www.amazon.com/gp/product/B01GGKYXVE/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) adapter to plug the white panda into my 2019 Macbook Air.  When I did I saw a blue LED flash briefly and then a redlight flashing at 0.9 seconds starts.  This is the "heartbeat" light and I think it just means the panda is powered on, but is not receiving CAN Data.
 <img src="images/Panda_Test_F150/connecting_panda_red_light.png" width="600">
 
+**Step 2:** 
+
