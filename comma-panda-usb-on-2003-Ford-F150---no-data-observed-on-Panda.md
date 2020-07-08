@@ -17,5 +17,5 @@ With the chrome browser open to the page `https://my.comma.ai/cabana/` as I am c
 <img src="images/Panda_Test_F150/chrome_recognize_panda.png" width="600">
 
 **Step 3:** <br />
-Next I want to select Live Data. In this example I am trying to see data streaming on the OBD_II port on my 2003 Ford F150.<br /> 
+Next I want to select **_Launch Realtime Streaming_**. In this example I am trying to see data streaming on the OBD_II port on my 2003 Ford F150.<br /> 
 <img src="images/Panda_Test_F150/cabana_options.png" width="600">
