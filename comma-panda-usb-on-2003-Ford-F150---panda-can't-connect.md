@@ -43,6 +43,7 @@ Repeat the steps to get comma panda connected over usb to the computer and we ge
 <img src="images/Panda_Test_F150/blank_cabana_screen.png" width="600">
 
 The end. <br />
+<img src="images/Panda_Test_F150/f150_exterior.png" width="600">
 
 
 
