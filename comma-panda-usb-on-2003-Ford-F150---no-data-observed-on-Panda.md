@@ -9,13 +9,13 @@ Still as an exercise, I wanted to outline what I did and capture it in GitHub wi
 
 ### Plug panda in to laptop over USB to check it connects to computer. 
 **Step 1:** <br /> 
-I used a [Male-Male USB cable](https://www.amazon.com/gp/product/B01KRO8D20/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) with a [USB A to USB C dongle](https://www.amazon.com/gp/product/B01GGKYXVE/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) adapter to plug the white panda into my 2019 Macbook Air.  When I did I saw a blue LED flash briefly and then a redlight flashing at 0.9 seconds starts.  This is the "heartbeat" light and I think it just means the panda is powered on, but is not receiving CAN Data.
+I used a [Male-Male USB cable](https://www.amazon.com/gp/product/B01KRO8D20/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) with a [USB A to USB C dongle](https://www.amazon.com/gp/product/B01GGKYXVE/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) adapter to plug the white panda into my 2019 Macbook Air.  When I did I saw a blue LED flash briefly and then a redlight flashing at 0.9 seconds starts.  This is the "heartbeat" light and I think it just means the panda is powered on, but is not receiving CAN Data.<br /> 
 <img src="images/Panda_Test_F150/connecting_panda_red_light.png" width="600">
 
 **Step 2:** <br />
-With the chrome browser open to the page `https://my.comma.ai/cabana/` as I am connecting the panda, I get a display saying that chrome recognizes the panda and wants to load [cabana](https://community.comma.ai/wiki/index.php/Cabana). I clicked this pop up box to begin the cabana web program.
+With the chrome browser open to the page `https://my.comma.ai/cabana/` as I am connecting the panda, I get a display saying that chrome recognizes the panda and wants to load [cabana](https://community.comma.ai/wiki/index.php/Cabana). I clicked this pop up box to begin the cabana web program.<br /> 
 <img src="images/Panda_Test_F150/chrome_recognize_panda.png" width="600">
 
 **Step 3:** <br />
-Next I want to select Live Data. In this example I am trying to see data streaming on the OBD_II port on my 2003 Ford F105
+Next I want to select Live Data. In this example I am trying to see data streaming on the OBD_II port on my 2003 Ford F150.<br /> 
 <img src="images/Panda_Test_F150/cabana_options.png" width="600">
