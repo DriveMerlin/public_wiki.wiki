@@ -21,7 +21,7 @@ Next I want to select **_Launch Realtime Streaming_**. In this example I am tryi
 <img src="images/Panda_Test_F150/cabana_options.png" width="600">
 
 **Step 4:** <br />
-Next I need to select a .dbc file, which is like a decoder ring for labeling CAN parameters so they can be human readable.  Unfortunately, I don't know if there even is a .dbc file for the 2003 Ford F150 in Open_DBC.  The closest thing I can find is a 2011_bodycan.dbc file, which is probably not going to be right, but it won't stop data, so it's ok if this is wrong. <br />
+Next I need to select a .dbc file, which is like a decoder ring for labeling CAN parameters so they can be human readable.  Unfortunately, I don't know if there even is a .dbc file for the 2003 Ford F150 in Open_DBC.  The closest thing I can find is a /...bodycan_2011.dbc file, which is probably not going to be right, but it won't stop data, so it's ok if this is wrong. <br />
 <img src="images/Panda_Test_F150/cabana_dbc_select.png" width="600">
 
 
