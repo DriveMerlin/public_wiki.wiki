@@ -25,10 +25,14 @@ Next I need to select a .dbc file, which is like a decoder ring for labeling CAN
 <img src="images/Panda_Test_F150/cabana_dbc_select.png" width="600">
 
 **Step 5:** <br />
-I now am seeing the cabana connected to the panda, however, because there is no vehicle present, we don't see any data, (however it doesn't work later on the vehicle either, but this is just a demonstration so fyi, this is where data will load) Here is an example of what cabana in action is supposed to look like, [demo](https://my.comma.ai/cabana/?demo=1)
+I now am seeing the cabana connected to the panda, however, because there is no vehicle present, we don't see any data, (however it doesn't work later on the vehicle either, but this is just a demonstration so fyi, this is where data will load) Here is an example of what cabana in action is supposed to look like, [demo](https://my.comma.ai/cabana/?demo=1)<br />
 <img src="images/Panda_Test_F150/blank_cabana_screen.png" width="600">
 
+### Plug in panda and run cabana on 2003 Ford F150.
 
+**Step 1:** <br />
+On the F150 the OBD_II port is located in the Driver's side footwell by one's right foot. Here is a photo showing it with the panda plugged into the port. <br />
+<img src="images/Panda_Test_F150/OBD_II_panda_wide.png" width="600">
 
 
 
